@@ -1,0 +1,6 @@
+git add main.c CMakeLists.txt .gitignore
+git commit -m "Snow King game".idea/
+cmake-build-*/
+*.exe
+*.dat
+*.save
